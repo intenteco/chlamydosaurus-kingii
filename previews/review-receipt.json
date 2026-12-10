@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.1818300038576126,
+      0.3244999945163727,
+      0.2809099853038788
+    ],
+    "bounds_min": [
+      -0.1818300038576126,
+      0.0006799999973736703,
+      -0.5049999952316284
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.3045984506607056,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.16258999705314636,
+      -0.11204500496387482
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 21,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.3045984506607056,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 12948,
+    "vertex_count": 6614,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 220544,
+    "path": "\\\\?\\C:\\github\\eco-intent\\chlamydosaurus-kingii\\dist\\chlamydosaurus-kingii.10d",
+    "sha256": "e3deff2a38415bc1f710736dbd16083fa254a064ca361df9151d21278214c6ee"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 126058,
+      "camera_distance_applied": 1.3045984506607056,
+      "camera_distance_requested": 1.3045984506607056,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.16258999705314636,
+        -0.11204500496387482
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "8859a04d5ac4fafab20b6a48765cf609d30bddf19ba9bc1daa7efbb1c9b681cf",
+      "width": 2048
+    },
+    {
+      "bytes": 132626,
+      "camera_distance_applied": 1.3045984506607056,
+      "camera_distance_requested": 1.3045984506607056,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.16258999705314636,
+        -0.11204500496387482
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "0711040a36f83bef0b86a77af5f820bb698fabad1ae461c2c950bcd308b71d2b",
+      "width": 2048
+    },
+    {
+      "bytes": 116232,
+      "camera_distance_applied": 1.3045984506607056,
+      "camera_distance_requested": 1.3045984506607056,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.16258999705314636,
+        -0.11204500496387482
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "1ba2c5ea012ccee1e95c5566a4a1c73fcfb30be51cdd6df60bbc8ab426e0d69d",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "chlamydosaurus-kingii",
+  "inspected_by_generator": false
+}
