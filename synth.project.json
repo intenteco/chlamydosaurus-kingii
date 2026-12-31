@@ -3,7 +3,7 @@
   "name": "chlamydosaurus-kingii",
   "domain": "biosphere",
   "work_packet": "TW-24",
-  "entity_iri": "https://ecopunk.org/entity/taxa/chlamydosaurus-kingii",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/chlamydosaurus-kingii",
   "entry_source": "source/chlamydosaurus-kingii.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

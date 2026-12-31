@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/chlamydosaurus-kingii"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/chlamydosaurus-kingii"
 "@type": "HypermediaAssetManifest"
 name: "chlamydosaurus-kingii"
 slug: "chlamydosaurus-kingii"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:cf487059ed1bd743dda31ae6bbb8c945242180ab4de8b7723258e6bdc211586d"
   pre_upgrade_sha256: "cf487059ed1bd743dda31ae6bbb8c945242180ab4de8b7723258e6bdc211586d"
+
+spatial_boundaries:
+  aabb_min_m: [-0.1818, 0.0007, -0.505]
+  aabb_max_m: [0.1818, 0.3245, 0.2809]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
