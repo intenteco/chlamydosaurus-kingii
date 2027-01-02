@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1463296,
-    "path": "\\\\?\\C:\\github\\eco-intent\\chlamydosaurus-kingii\\dist\\chlamydosaurus-kingii-pbr.10d",
+    "path": "chlamydosaurus-kingii/dist/chlamydosaurus-kingii-pbr.10d",
     "sha256": "1900be85e292b6eb3572d35ecf7e6379668a7ffedbec3533df57ec640eb4d08a"
   },
   "textures": {
     "asset_key": "outputs/chlamydosaurus-kingii-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\chlamydosaurus-kingii\\dist\\chlamydosaurus-kingii.hmc",
+    "hmc_path": "chlamydosaurus-kingii/dist/chlamydosaurus-kingii.hmc",
     "hmc_sha256": "4039514c0ab2b3238bbd5828de03cc609d213607564a454dc08ecdc37639d877",
     "requested": 2,
     "resident": 2
