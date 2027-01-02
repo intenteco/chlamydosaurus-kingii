@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 4.683567047119141,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1463296,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_chlamydosaurus-kingii_2uqsjvwk\\chlamydosaurus-kingii-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\chlamydosaurus-kingii\\dist\\chlamydosaurus-kingii-pbr.10d",
     "sha256": "1900be85e292b6eb3572d35ecf7e6379668a7ffedbec3533df57ec640eb4d08a"
   },
   "textures": {
     "asset_key": "outputs/chlamydosaurus-kingii-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_chlamydosaurus-kingii_2uqsjvwk\\stage\\chlamydosaurus-kingii.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\chlamydosaurus-kingii\\dist\\chlamydosaurus-kingii.hmc",
     "hmc_sha256": "4039514c0ab2b3238bbd5828de03cc609d213607564a454dc08ecdc37639d877",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 5160833,
+      "bytes": 765909,
       "camera_distance_applied": 4.683567047119141,
       "camera_distance_requested": 4.683567047119141,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "3929809f0b9d3de7cf99d0b8cf7cf76494272c3f661c63b555562162ffac34cb",
-      "width": 2048
+      "height": 768,
+      "sha256": "ca451ac5aad1d869f99a8eed9ab0738d19ab39cd56e24f2637ce9a4f31f500ae",
+      "width": 768
     },
     {
-      "bytes": 4880429,
+      "bytes": 704185,
       "camera_distance_applied": 4.683567047119141,
       "camera_distance_requested": 4.683567047119141,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "c111f42e4b7195a066a2c80a3037b242c16763fa062aaecf59221a1ff23f6634",
-      "width": 2048
+      "height": 768,
+      "sha256": "8a40387a8eb741945f7317e51b7ba46dd32f65025bff660aa7de09fb9a93b87c",
+      "width": 768
     },
     {
-      "bytes": 5159669,
+      "bytes": 776312,
       "camera_distance_applied": 4.683567047119141,
       "camera_distance_requested": 4.683567047119141,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "90a92bc4ca5b121b4180d442fe105899d2663750de010edd205bb78dc0408df2",
-      "width": 2048
+      "height": 768,
+      "sha256": "07c629ae7fa664c5ca2c36991a054202af2a962d8d8a6196896f927372c92ca9",
+      "width": 768
     }
   ]
 }
